@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010049-C631-ErdosSmoothSummandsEveryPositiveExponent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c7ee26d175ad93563dfa9e3e7c7595d795169d77312aeec280cd57eac7730803",
+      "source": {
+        "revision": "c3ba1d56d28b3c84ef36fa0578657fd3555aa4b9",
+        "path": "README.md",
+        "sha256": "85f20155b740c278ffc140894c9654c666c1a11cf6b93f0936a3dfecd834ec9c",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 272, final paragraph, beginning “(4) is related to another old conjecture of mine”. The assertion with every positive exponent, writing epsilon for the reciprocal of alpha.",
+        "prior_credit": "Paul Erdős posed the conjecture. Ronald L. Graham coauthored a restatement and Ben Green posed the equivalent interval version. Antal Balog established a bound with a fixed positive base exponent and arbitrary positive slack."
+      },
+      "reading": {
+        "en": {
+          "statement": "Given any real $\\varepsilon>0$, is there a threshold $N(\\varepsilon)$ such that every integer $n>N(\\varepsilon)$ can be written as $n=a+b$ with every prime divisor of $ab$ strictly less than $n^\\varepsilon$?\n\nBalog’s theorem allows any positive slack $\\delta$ around the fixed base exponent $\\frac{4}{9\\sqrt{e}}$. It gives a bound with exponent $\\frac{4}{9\\sqrt{e}}+\\delta$. The conjecture asks for exponents arbitrarily close to zero.",
+          "title": "Erdős’s conjecture on sums of two smooth integers for every positive exponent",
+          "value": "Quantifying over every positive exponent captures the subpower question. Each exponent may have its own threshold."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，是否存在阈值 $N(\\varepsilon)$，使得每个整数 $n>N(\\varepsilon)$ 都能写成 $n=a+b$，且 $ab$ 的每个素因子都严格小于 $n^\\varepsilon$？\n\nBalog 的定理在固定基础指数 $\\frac{4}{9\\sqrt{e}}$ 上加任意正余量 $\\delta$，得到指数为 $\\frac{4}{9\\sqrt{e}}+\\delta$ 的上界。该猜想要求指数可以任意接近零。",
+          "title": "埃尔德什关于两个光滑数之和的任意正指数猜想",
+          "value": "对每个正指数分别量化，刻画了亚幂上界问题。阈值可以依赖于指数。"
+        }
+      }
+    }
+  }
 }
